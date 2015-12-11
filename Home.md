@@ -10,7 +10,7 @@ Open edX 日本ユーザー会で情報共有のための場所です。
 ## 学習分析
 
 # リンク集
-[Open edX 日本ユーザー会](http://www.openedx.jp/)
+[Open edX 日本ユーザー会](http://www.openedx.jp/)  
 [Googleグループ](https://groups.google.com/forum/#!forum/openedx-jp)
 
 # その他
