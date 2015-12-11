@@ -11,6 +11,7 @@ Open edX 日本ユーザー会で情報共有のための場所です。
 
 # リンク集
 [Open edX 日本ユーザー会](http://www.openedx.jp/)
+[Googleグループ](https://groups.google.com/forum/#!forum/openedx-jp)
 
 # その他
 ## イベント
