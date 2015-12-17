@@ -1,3 +1,5 @@
+<img src="https://open.edx.org/sites/default/files/wysiwyg/enrollment_verified.png" />
+
 # Open edXとラーニング・アナリティクス
 
 edXプラットフォームは「ビッグデータ」時代に設計されたLMS (Learning Management System）であり，
@@ -45,7 +47,9 @@ Open edXのAnalytics機能では，コースや受講者が以下のように視
 
 ### [edX Insights] Course analytics
 [https://open.edx.org/features/edx-insights-our-course-analytics-product-now-available](https://open.edx.org/features/edx-insights-our-course-analytics-product-now-available)
+
 ![](https://open.edx.org/sites/default/files/wysiwyg/enrollment_verified.png)
+
 ![](https://open.edx.org/sites/default/files/wysiwyg/Geography.png)
 
 ### [edX Insights] Student demographic data
