@@ -8,6 +8,7 @@ Open edX 日本ユーザー会で情報共有のための場所です。
 ## 導入
 
 ## 学習分析
+[Open edXにおける学習分析](https://github.com/OpenedX-JP/wiki/wiki/openedx_analytics)
 
 # リンク集
 [Open edX 日本ユーザー会](http://www.openedx.jp/)  
