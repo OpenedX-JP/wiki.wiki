@@ -37,7 +37,7 @@ Open edXのAnalytics機能では，コースや受講者が以下のように視
 ### [edX Insights] Student performance on graded problems
 [https://open.edx.org/features/student-performance-graded-problems-edx-insights-0](https://open.edx.org/features/student-performance-graded-problems-edx-insights-0)
 ![](https://open.edx.org/sites/default/files/wysiwyg/problems%20in%20an%20assignment.png)
-![](https://open.edx.org/sites/default/files/wysiwyg/Insights_performance.png)
+![Insights_performance](https://open.edx.org/sites/default/files/wysiwyg/Insights_performance.png)
 
 ### [edX Insights] Enrollment history broken down by honor code and verified certificates
 [https://open.edx.org/features/enrollment-history-broken-down-honor-code-and-verified-certificates-edx-insights](https://open.edx.org/features/enrollment-history-broken-down-honor-code-and-verified-certificates-edx-insights)
