@@ -1,5 +1,3 @@
-<img src="https://open.edx.org/sites/default/files/wysiwyg/enrollment_verified.png" />
-
 # Open edXとラーニング・アナリティクス
 
 edXプラットフォームは「ビッグデータ」時代に設計されたLMS (Learning Management System）であり，
@@ -36,29 +34,26 @@ Open edXの各データのフォーマットやスキームは以下のように
 
 Open edXのAnalytics機能では，コースや受講者が以下のように視覚化される。
 
-### [edX Insights] Student performance on graded problems
-[https://open.edx.org/features/student-performance-graded-problems-edx-insights-0](https://open.edx.org/features/student-performance-graded-problems-edx-insights-0)
-![](https://open.edx.org/sites/default/files/wysiwyg/problems%20in%20an%20assignment.png)
-![Insights_performance](https://open.edx.org/sites/default/files/wysiwyg/Insights_performance.png)
+- [Insights] [Student performance on graded problems](https://open.edx.org/features/student-performance-graded-problems-edx-insights-0)
 
-### [edX Insights] Enrollment history broken down by honor code and verified certificates
-[https://open.edx.org/features/enrollment-history-broken-down-honor-code-and-verified-certificates-edx-insights](https://open.edx.org/features/enrollment-history-broken-down-honor-code-and-verified-certificates-edx-insights)
-![](https://open.edx.org/sites/default/files/wysiwyg/enrollment_verified.png)
+    - [problems in an assignment](https://open.edx.org/sites/default/files/wysiwyg/problems%20in%20an%20assignment.png)
+    - [Insights_performance](https://open.edx.org/sites/default/files/wysiwyg/Insights_performance.png)
 
-### [edX Insights] Course analytics
-[https://open.edx.org/features/edx-insights-our-course-analytics-product-now-available](https://open.edx.org/features/edx-insights-our-course-analytics-product-now-available)
+- [Insights] [Enrollment history broken down by honor code and verified certificates](https://open.edx.org/features/enrollment-history-broken-down-honor-code-and-verified-certificates-edx-insights)
 
-![](https://open.edx.org/sites/default/files/wysiwyg/enrollment_verified.png)
+    - [Enrollment](https://open.edx.org/sites/default/files/wysiwyg/enrollment_verified.png)
 
-![](https://open.edx.org/sites/default/files/wysiwyg/Geography.png)
+- [Insights] [Course analytics](https://open.edx.org/features/edx-insights-our-course-analytics-product-now-available)
 
-### [edX Insights] Student demographic data
-[https://open.edx.org/features/student-demographic-data-added-edx-insights](https://open.edx.org/features/student-demographic-data-added-edx-insights)
-![](https://open.edx.org/sites/default/files/wysiwyg/age_chart_MOOC.png)
+    - [Weekly Student Engagement](https://open.edx.org/sites/default/files/wysiwyg/Engagement_Chart.png)
+    - [Geography](https://open.edx.org/sites/default/files/wysiwyg/Geography.png)
 
-### [edX Insights] IN PROGRESS
-- Per-video activity report
-- Identifying at-risk and disengaged students
+- [Insights] [Student demographic data](https://open.edx.org/features/student-demographic-data-added-edx-insights)
+    - [Age chart](https://open.edx.org/sites/default/files/wysiwyg/age_chart_MOOC.png)
+
+- 開発中
+    - Per-video activity report
+    - Identifying at-risk and disengaged students
 
 ## その他のOpen edXデータの分析，視覚化例
 
